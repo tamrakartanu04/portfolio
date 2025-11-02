@@ -1,0 +1,25 @@
+{
+  "name": "tanu-tamrakar-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio website for Tanu Tamrakar",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8000",
+    "dev": "npx http-server -p 8000 -o"
+  },
+  "keywords": [
+    "portfolio",
+    "website",
+    "responsive",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "Tanu Tamrakar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tamrakartanu04/portfolio.git"
+  }
+}
+

@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanu Tamrakar - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">TT</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="section home-section neon-edge">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-left" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="profile-image-wrapper">
+                        <div class="profile-glow"></div>
+                        <img src="img.jpg" alt="Tanu Tamrakar" class="profile-image" id="profileImage" onerror="this.src='https://via.placeholder.com/400x400/4F46E5/E0E7FF?text=TT'">
+                    </div>
+                </div>
+                <div class="hero-right">
+                    <p class="intro-greeting" data-aos="fade-up">Do you want to know who I am? 👀</p>
+                    <div class="typing-container" data-aos="fade-up" data-aos-delay="200">
+                        <h1 class="hero-title">
+                            <span id="typed-text"></span>
+                        </h1>
+                    </div>
+                    <div class="name-highlight" data-aos="fade-up" data-aos-delay="400">
+                        <span class="name-text">Tanu Tamrakar</span>
+                        <span class="glowing-underline"></span>
+                    </div>
+                    <a href="#about" class="btn-know-more" data-aos="fade-up" data-aos-delay="600">
+                        <span>Let's Go 🚀</span>
+                        <div class="btn-glow"></div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section neon-edge">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">About Me</h2>
+            <div class="about-content" data-aos="fade-up" data-aos-delay="200">
+                <div class="about-card glass-card">
+                    <div class="about-left">
+                        <div class="about-image-wrapper">
+                            <div class="about-image-glow"></div>
+                            <img src="img.jpg" alt="Tanu Tamrakar" class="about-image" onerror="this.src='https://via.placeholder.com/250x250/4F46E5/E0E7FF?text=TT'">
+                        </div>
+                    </div>
+                    <div class="about-right">
+                        <div class="about-header">
+                            <i class="fas fa-user-circle about-icon"></i>
+                            <h3>About Tanu</h3>
+                        </div>
+                        <div class="about-info">
+                            <div class="info-item">
+                                <i class="fas fa-graduation-cap"></i>
+                                <span>Computer Science student at <strong>Technocrats Institute of Technology, Bhopal</strong> (Batch 2023–2027, <strong>CGPA 7.9</strong>)</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-code"></i>
+                                <span>I love solving problems, learning new technologies, and building creative projects.</span>
+                            </div>
+                        </div>
+                        <p class="about-description">
+                            I'm a Computer Science student at Technocrats Institute of Technology, Bhopal (Batch 2023–2027, CGPA 7.9). 
+                            I love building creative projects, exploring AI, and solving problems with elegant code.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section neon-edge">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Skills</h2>
+            <div class="skill-categories" data-aos="fade-up" data-aos-delay="100">
+                <button class="category-btn active" data-category="all">All</button>
+                <button class="category-btn" data-category="programming">Programming</button>
+                <button class="category-btn" data-category="web">Web</button>
+                <button class="category-btn" data-category="database">Database</button>
+                <button class="category-btn" data-category="tools">Tools</button>
+                <button class="category-btn" data-category="soft">Soft Skills</button>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card glass-card" data-category="programming" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="skill-icon">
+                        <i class="fab fa-cuttlefish"></i>
+                    </div>
+                    <h3>C</h3>
+                    <span class="skill-level">Advanced</span>
+                </div>
+                <div class="skill-card glass-card" data-category="programming" data-aos="zoom-in" data-aos-delay="150">
+                    <div class="skill-icon">
+                        <i class="fab fa-cplusplus"></i>
+                    </div>
+                    <h3>C++</h3>
+                    <span class="skill-level">Advanced</span>
+                </div>
+                <div class="skill-card glass-card" data-category="programming" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="skill-icon">
+                        <i class="fab fa-java"></i>
+                    </div>
+                    <h3>Java</h3>
+                    <span class="skill-level">Intermediate</span>
+                </div>
+                <div class="skill-card glass-card" data-category="web" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="skill-icon">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <h3>HTML</h3>
+                    <span class="skill-level">Advanced</span>
+                </div>
+                <div class="skill-card glass-card" data-category="web" data-aos="zoom-in" data-aos-delay="150">
+                    <div class="skill-icon">
+                        <i class="fab fa-css3-alt"></i>
+                    </div>
+                    <h3>CSS</h3>
+                    <span class="skill-level">Advanced</span>
+                </div>
+                <div class="skill-card glass-card" data-category="web" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="skill-icon">
+                        <i class="fab fa-js"></i>
+                    </div>
+                    <h3>JavaScript</h3>
+                    <span class="skill-level">Intermediate</span>
+                </div>
+                <div class="skill-card glass-card" data-category="database" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="skill-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>MySQL</h3>
+                    <span class="skill-level">Intermediate</span>
+                </div>
+                <div class="skill-card glass-card" data-category="tools" data-aos="zoom-in" data-aos-delay="150">
+                    <div class="skill-icon">
+                        <i class="fab fa-git-alt"></i>
+                    </div>
+                    <h3>Git</h3>
+                    <span class="skill-level">Intermediate</span>
+                </div>
+                <div class="skill-card glass-card" data-category="tools" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="skill-icon">
+                        <i class="fab fa-github"></i>
+                    </div>
+                    <h3>GitHub</h3>
+                    <span class="skill-level">Intermediate</span>
+                </div>
+                <div class="skill-card glass-card" data-category="soft" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="skill-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Problem Solving</h3>
+                </div>
+                <div class="skill-card glass-card" data-category="soft" data-aos="zoom-in" data-aos-delay="150">
+                    <div class="skill-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Teamwork</h3>
+                </div>
+                <div class="skill-card glass-card" data-category="soft" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="skill-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Communication</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section neon-edge">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card glass-card" data-aos="flip-left" data-aos-delay="100">
+                    <div class="project-front">
+                        <div class="project-image">
+                            <i class="fas fa-cloud-sun-rain"></i>
+                        </div>
+                        <h3 class="project-name">Retrieve Weather on Demand 🌦️</h3>
+                        <p class="project-year">2025</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                    </div>
+                    <div class="project-back">
+                        <h4>Project Description</h4>
+                        <p>A responsive web app that displays real-time weather information using live API integration.</p>
+                        <div class="project-features">
+                            <span><i class="fas fa-check"></i> Real-time data</span>
+                            <span><i class="fas fa-check"></i> API integration</span>
+                            <span><i class="fas fa-check"></i> Responsive design</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card glass-card" data-aos="flip-right" data-aos-delay="200">
+                    <div class="project-front">
+                        <div class="project-image">
+                            <i class="fas fa-tasks"></i>
+                        </div>
+                        <h3 class="project-name">To-Do List App ✅</h3>
+                        <p class="project-year">2025</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                    </div>
+                    <div class="project-back">
+                        <h4>Project Description</h4>
+                        <p>A web-based app to manage daily tasks with features for adding, deleting, and marking tasks as complete.</p>
+                        <div class="project-features">
+                            <span><i class="fas fa-check"></i> Add tasks</span>
+                            <span><i class="fas fa-check"></i> Delete tasks</span>
+                            <span><i class="fas fa-check"></i> Mark complete</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="section achievements-section neon-edge">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Achievements</h2>
+            <div class="timeline-wrapper">
+                <div class="timeline-line"></div>
+                <div class="achievements-timeline">
+                    <div class="achievement-item glass-card" data-aos="fade-right" data-aos-delay="100">
+                        <div class="timeline-dot"></div>
+                        <div class="achievement-badge">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="achievement-content">
+                            <h3>3rd Rank</h3>
+                            <p>Institute Level Coding Contest</p>
+                        </div>
+                    </div>
+                    <div class="achievement-item glass-card" data-aos="fade-left" data-aos-delay="150">
+                        <div class="timeline-dot"></div>
+                        <div class="achievement-badge">
+                            <i class="fas fa-users-cog"></i>
+                        </div>
+                        <div class="achievement-content">
+                            <h3>Organizer</h3>
+                            <p>ICACIT Conference</p>
+                        </div>
+                    </div>
+                    <div class="achievement-item glass-card" data-aos="fade-right" data-aos-delay="200">
+                        <div class="timeline-dot"></div>
+                        <div class="achievement-badge">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <div class="achievement-content">
+                            <h3>Python Training</h3>
+                            <p>Completed</p>
+                        </div>
+                    </div>
+                    <div class="achievement-item glass-card" data-aos="fade-left" data-aos-delay="250">
+                        <div class="timeline-dot"></div>
+                        <div class="achievement-badge">
+                            <i class="fab fa-react"></i>
+                        </div>
+                        <div class="achievement-content">
+                            <h3>React.js</h3>
+                            <p>Coding Thinker</p>
+                        </div>
+                    </div>
+                    <div class="achievement-item glass-card" data-aos="fade-right" data-aos-delay="300">
+                        <div class="timeline-dot"></div>
+                        <div class="achievement-badge">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <div class="achievement-content">
+                            <h3>MP Govt. Competition</h3>
+                            <p>Project Idea Competition</p>
+                        </div>
+                    </div>
+                    <div class="achievement-item glass-card" data-aos="fade-left" data-aos-delay="100">
+                        <div class="timeline-dot"></div>
+                        <div class="achievement-badge">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="achievement-content">
+                            <h3>3⭐ GeeksforGeeks</h3>
+                            <p>200+ problems solved</p>
+                        </div>
+                    </div>
+                    <div class="achievement-item glass-card" data-aos="fade-right" data-aos-delay="150">
+                        <div class="timeline-dot"></div>
+                        <div class="achievement-badge">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="achievement-content">
+                            <h3>4⭐ HackerRank</h3>
+                            <p>Expert in C</p>
+                        </div>
+                    </div>
+                    <div class="achievement-item glass-card" data-aos="fade-left" data-aos-delay="200">
+                        <div class="timeline-dot"></div>
+                        <div class="achievement-badge">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <div class="achievement-content">
+                            <h3>500+ Problems</h3>
+                            <p>CodeChef</p>
+                        </div>
+                    </div>
+                    <div class="achievement-item glass-card" data-aos="fade-right" data-aos-delay="250">
+                        <div class="timeline-dot"></div>
+                        <div class="achievement-badge">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <div class="achievement-content">
+                            <h3>100+ Problems</h3>
+                            <p>LeetCode</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section neon-edge">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Contact</h2>
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="contact-item glass-card">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <a href="mailto:tamrakartanu602@gmail.com">tamrakartanu602@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item glass-card">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <a href="tel:+919329288736">+91 9329288736</a>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/tanu-tamrakar-945a7a286/" target="_blank" class="social-link" rel="noopener noreferrer" data-aos="zoom-in" data-aos-delay="100">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/tamrakartanu04" target="_blank" class="social-link" rel="noopener noreferrer" data-aos="zoom-in" data-aos-delay="150">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.geeksforgeeks.org/user/tamrakartanu04/" target="_blank" class="social-link" rel="noopener noreferrer" data-aos="zoom-in" data-aos-delay="200">
+                            <i class="fas fa-code"></i>
+                        </a>
+                        <a href="https://www.hackerrank.com/profile/tamrakartanu04" target="_blank" class="social-link" rel="noopener noreferrer" data-aos="zoom-in" data-aos-delay="250">
+                            <i class="fab fa-hackerrank"></i>
+                        </a>
+                        <a href="https://www.codechef.com/users/tamrakartanu04" target="_blank" class="social-link" rel="noopener noreferrer" data-aos="zoom-in" data-aos-delay="300">
+                            <i class="fas fa-laptop-code"></i>
+                        </a>
+                        <a href="https://leetcode.com/u/tamrakartanu04/" target="_blank" class="social-link" rel="noopener noreferrer" data-aos="zoom-in" data-aos-delay="350">
+                            <i class="fas fa-code"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper" data-aos="fade-left">
+                    <form class="contact-form glass-card" id="contactForm">
+                        <h3>Send Message</h3>
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required>
+                            <label for="name">Name</label>
+                            <span class="input-border"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required>
+                            <label for="email">Email</label>
+                            <span class="input-border"></span>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <label for="message">Message</label>
+                            <span class="input-border"></span>
+                        </div>
+                        <button type="submit" class="submit-btn">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Tanu Tamrakar. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
