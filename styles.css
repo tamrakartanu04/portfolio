@@ -3,6 +3,10 @@
     padding: 0;
     box-sizing: border-box;
 }
+.neon-edge::before,
+.neon-edge::after {
+  display: none !important;
+}
 
 :root {
     --bg-dark: #000000;
@@ -45,10 +49,10 @@ body {
 
 /* Glassmorphism Effect */
 .glass-card {
-    background: rgba(10, 10, 10, 0.9);
+    background: var(--glass-bg);
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
-    border: 1px solid rgba(255, 215, 0, 0.3);
+    border: 1px solid var(--glass-border);
     border-radius: 15px;
     box-shadow: var(--shadow);
     transition: all 0.3s ease;
@@ -56,8 +60,8 @@ body {
 
 .glass-card:hover {
     transform: translateY(-5px);
-    box-shadow: var(--shadow-glow-yellow), var(--shadow);
-    border-color: rgba(255, 215, 0, 0.5);
+    box-shadow: var(--shadow-glow-cyan), var(--shadow);
+    border-color: rgba(0, 255, 255, 0.3);
 }
 
 /* Navigation */
@@ -156,6 +160,7 @@ body {
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 2rem;
+    overflow: visible
 }
 
 .section-title {
@@ -188,9 +193,8 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: linear-gradient(180deg, #000000 0%, #0A0A0A 100%);
+    background: transparent;
     position: relative;
-    padding: 2rem 0;
 }
 
 .hero-content {
@@ -214,7 +218,6 @@ body {
     height: 350px;
     animation: float 3s ease-in-out infinite;
     padding: 20px;
-    z-index: 10;
 }
 
 @keyframes float {
@@ -474,7 +477,9 @@ body {
     max-width: 1000px;
     width: 100%;
     border: 1px solid rgba(0, 255, 255, 0.2);
+
 }
+
 
 .about-card:hover {
     border-color: rgba(0, 255, 255, 0.5);
@@ -580,12 +585,6 @@ body {
 .skills-section {
     background: #000000;
     padding: 5rem 0;
-    position: relative;
-}
-
-.skills-section .container {
-    position: relative;
-    z-index: 10;
 }
 
 .skill-categories {
@@ -798,12 +797,6 @@ body {
 .achievements-section {
     background: #000000;
     padding: 5rem 0;
-    position: relative;
-}
-
-.achievements-section .container {
-    position: relative;
-    z-index: 10;
 }
 
 .timeline-wrapper {
@@ -842,8 +835,6 @@ body {
     width: 50%;
     opacity: 1;
     visibility: visible;
-    background: rgba(10, 10, 10, 0.8);
-    border: 1px solid rgba(255, 215, 0, 0.2);
 }
 
 .achievement-item:nth-child(odd) {
@@ -1312,4 +1303,346 @@ body {
 /* Smooth Scrolling */
 html {
     scroll-behavior: smooth;
+}
+
+/* === FIX VISIBILITY ISSUES === */
+#particles-js,
+.floating-dots {
+  z-index: 0 !important;
+}
+
+.section {
+  position: relative;
+  z-index: 10;
+}
+
+/* Make sure profile image shows above background */
+.profile-image-wrapper {
+  z-index: 20 !important;
+  position: relative;
+}
+
+/* Fix timeline & achievements visibility */
+.achievements-section {
+  position: relative;
+  z-index: 15;
+  background: linear-gradient(180deg, #000000, #0f0f0f);
+}
+
+/* Add visual contrast to achievements cards */
+.achievement-item {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border: 1px solid rgba(255, 215, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.achievement-item:hover {
+  transform: translateY(-5px) scale(1.02);
+  border-color: rgba(255, 215, 0, 0.6);
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.4);
+}
+
+.achievement-badge {
+  background: rgba(255, 215, 0, 0.9);
+  color: #000;
+}
+/* 🛠 FIX: Achievements visibility */
+#achievements {
+  background: linear-gradient(180deg, #0a0a0a, #1a1a1a);
+  position: relative;
+  z-index: 10;
+  padding: 5rem 0;
+  color: #fff;
+
+}
+
+.achievements-section .section-title {
+  color: #FFD700;
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.7);
+}
+
+/* Ensure timeline and items show up clearly */
+.timeline-wrapper {
+  position: relative;
+  z-index: 15;
+}
+
+.timeline-line {
+  background: #FFD700;
+  opacity: 0.5;
+}
+
+.achievements-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  position: relative;
+  z-index: 20;
+}
+
+/* Achievement Cards */
+.achievement-item {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 215, 0, 0.3);
+  border-radius: 15px;
+  padding: 1.5rem;
+  transition: all 0.4s ease;
+  position: relative;
+  z-index: 30;
+}
+
+.achievement-item:hover {
+  transform: scale(1.03);
+  border-color: rgba(255, 215, 0, 0.6);
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.4);
+}
+
+/* Badges */
+.achievement-badge {
+  font-size: 2rem;
+  width: 60px;
+  height: 60px;
+  background: rgba(255, 215, 0, 0.9);
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  flex-shrink: 0;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.4);
+}
+
+/* Timeline Dots */
+.timeline-dot {
+  position: absolute;
+  left: -10px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  background: #FFD700;
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(255, 215, 0, 0.8);
+}
+
+/* Ensure text is visible */
+.achievement-content h3 {
+  color: #FFD700;
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.7);
+}
+
+.achievement-content p {
+  color: #fff;
+  opacity: 0.9;
+}
+
+/* z-index fix for particles background */
+#particles-js {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0 !important; /* ensures it's behind everything */
+}
+/* 🛠 FINAL FIX — Achievements Visibility Issue */
+
+/* Make sure background animations stay behind everything */
+#particles-js,
+.floating-dots,
+canvas {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0 !important;
+  pointer-events: none;
+}
+
+/* Force all visible sections to appear above */
+.section,
+#home,
+#about,
+#skills,
+#projects,
+#achievements,
+#contact,
+footer {
+  position: relative !important;
+  z-index: 100 !important;
+}
+/* 🔧 FINAL FIX: Bring Achievements fully above all layers */
+/* === FIX: Achievements Section Visibility === */
+#achievements {
+  position: relative !important;
+  z-index: 50 !important;
+  background: linear-gradient(180deg, #000000, #0f0f0f) !important;
+  padding: 6rem 0 !important;
+  color: #fff !important;
+  overflow: visible !important;
+}
+
+#achievements * {
+  position: relative;
+  z-index: 51;
+  color: #fff;
+}
+
+/* Timeline line fix */
+.timeline-wrapper {
+  position: relative;
+  width: 100%;
+  margin-top: 3rem;
+}
+
+.timeline-line {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translateX(-50%);
+  width: 3px;
+  height: 100%;
+  background: #FFD700;
+  opacity: 0.5;
+  z-index: 10;
+}
+
+/* Achievement item visibility */
+.achievements-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  position: relative;
+  z-index: 20;
+}
+
+.achievement-item {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 215, 0, 0.3);
+  border-radius: 15px;
+  padding: 1.5rem;
+  transition: all 0.4s ease;
+  position: relative;
+  z-index: 30;
+}
+
+.achievement-item:hover {
+  transform: scale(1.03);
+  border-color: rgba(255, 215, 0, 0.6);
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.4);
+}
+
+.achievement-badge {
+  font-size: 2rem;
+  width: 60px;
+  height: 60px;
+  background: rgba(255, 215, 0, 0.9);
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  flex-shrink: 0;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.4);
+}
+
+/* 🚨 TEMP FIX: Force show Achievements content */
+#achievements {
+  position: relative !important;
+  z-index: 9999 !important;
+  background: #000 !important;
+  padding: 6rem 0 !important;
+  color: #fff !important;
+  overflow: visible !important;
+  
+}
+
+#achievements * {
+  position: relative !important;
+  z-index: 99999 !important;
+  color: #fff !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+.neon-edge::before,
+.neon-edge::after,
+#particles-js {
+  display: none !important;
+}
+
+.timeline-line {
+  width: 4px !important;
+  background: #FFD700 !important;
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translateX(-50%);
+  height: 100%;
+  z-index: 10;
+}
+#achievements {
+  position: relative;
+  z-index: 15;
+  background: linear-gradient(180deg, #0a0a0a, #1a1a1a);
+  padding: 5rem 0;
+  color: #fff;
+  overflow: visible;
+}
+
+/* Section Title Styling */
+.achievements-section .section-title {
+  color: #FFD700;
+  text-shadow: 0 0 12px rgba(255, 215, 0, 0.8);
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+/* Timeline Line */
+.timeline-line {
+  width: 3px;
+  background: linear-gradient(to bottom, #FFD700, #FF4500);
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translateX(-50%);
+  height: 100%;
+  z-index: 10;
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+}
+
+/* Achievement Cards */
+.achievement-item {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 215, 0, 0.3);
+  border-radius: 15px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(6px);
+}
+
+.achievement-item:hover {
+  transform: translateY(-6px) scale(1.02);
+  border-color: rgba(255, 215, 0, 0.7);
+  box-shadow: 0 0 25px rgba(255, 215, 0, 0.4);
+}
+
+/* Achievement Badge */
+.achievement-badge {
+  background: rgba(255, 215, 0, 0.9);
+  color: #000;
+  font-weight: bold;
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
 }

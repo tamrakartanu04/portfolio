@@ -5,6 +5,29 @@ AOS.init({
     offset: 100
 });
 
+const music = document.getElementById("bg-music");
+  let musicStarted = false;
+
+  // Function to start playing
+  function startMusic() {
+    if (!musicStarted) {
+      music.play()
+        .then(() => {
+          musicStarted = true;
+          console.log("🎵 Music started!");
+        })
+        .catch(err => {
+          console.warn("Autoplay blocked:", err);
+        });
+    }
+  }
+
+  // ✅ Detect various user interactions
+  window.addEventListener("scroll", startMusic);
+  window.addEventListener("click", startMusic);
+  window.addEventListener("keydown", startMusic);
+  window.addEventListener("touchstart", startMusic);
+
 // Create Floating Dots Background - Very Subtle
 function createFloatingDots() {
     const dotsContainer = document.createElement('div');
@@ -415,3 +438,4 @@ window.addEventListener('load', () => {
         delay: 0.3
     });
 });
+
